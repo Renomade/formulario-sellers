@@ -1,0 +1,1327 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pesquisa de Mercado - Sellers de Marketplaces</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header class="form-header">
+            <h1>Pesquisa de Mercado - Sellers de Marketplaces</h1>
+            <p class="subtitle">Ajude-nos a entender melhor as necessidades e desafios dos vendedores em marketplaces</p>
+            <div class="progress-bar">
+                <div class="progress-fill" id="progressFill"></div>
+            </div>
+            <p class="progress-text" id="progressText">Seção 1 de 13</p>
+        </header>
+
+        <form id="marketplaceForm">
+            <!-- Seção 1: Identificação e Dados Básicos -->
+            <section class="form-section active" data-section="1">
+                <h2>📋 Identificação e Dados Básicos</h2>
+                
+                <div class="form-group">
+                    <label for="nomeseller">Nome do Seller *</label>
+                    <input type="text" id="nomeseller" name="nomeseller" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Tem CNPJ próprio ou usa CNPJ de terceiros? *</label>
+                    <div class="radio-group">
+                        <label class="radio-label">
+                            <input type="radio" name="cnpj" value="proprio" required>
+                            <span>CNPJ Próprio</span>
+                        </label>
+                        <label class="radio-label">
+                            <input type="radio" name="cnpj" value="terceiros">
+                            <span>CNPJ de Terceiros</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label>Qual regime tributário? *</label>
+                    <div class="radio-group">
+                        <label class="radio-label">
+                            <input type="radio" name="regime" value="mei" required>
+                            <span>MEI</span>
+                        </label>
+                        <label class="radio-label">
+                            <input type="radio" name="regime" value="simples">
+                            <span>SIMPLES Nacional</span>
+                        </label>
+                        <label class="radio-label">
+                            <input type="radio" name="regime" value="presumido">
+                            <span>Lucro Presumido</span>
+                        </label>
+                        <label class="radio-label">
+                            <input type="radio" name="regime" value="real">
+                            <span>Lucro Real</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label>Possui contabilidade? *</label>
+                    <div class="radio-group">
+                        <label class="radio-label">
+                            <input type="radio" name="contabilidade" value="sim" required>
+                            <span>Sim</span>
+                        </label>
+                        <label class="radio-label">
+                            <input type="radio" name="contabilidade" value="nao">
+                            <span>Não</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label>Possui controladoria? *</label>
+                    <div class="radio-group">
+                        <label class="radio-label">
+                            <input type="radio" name="controladoria" value="sim" required>
+                            <span>Sim</span>
+                        </label>
+                        <label class="radio-label">
+                            <input type="radio" name="controladoria" value="nao">
+                            <span>Não</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label>Fazem auditoria mensal? *</label>
+                    <div class="radio-group">
+                        <label class="radio-label">
+                            <input type="radio" name="auditoria" value="sim" required>
+                            <span>Sim</span>
+                        </label>
+                        <label class="radio-label">
+                            <input type="radio" name="auditoria" value="nao">
+                            <span>Não</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="melhoria_contabil">O que deveria ter de melhoria em um serviço contábil?</label>
+                    <textarea id="melhoria_contabil" name="melhoria_contabil" rows="4" placeholder="Descreva suas sugestões..."></textarea>
+                </div>
+            </section>
+
+            <!-- Seção 2: Produtos e Fornecedores -->
+            <section class="form-section" data-section="2">
+                <h2>📦 Produtos e Fornecedores</h2>
+                
+                <div class="form-group">
+                    <label for="porque_marketplace">Por que vende em um Marketplace? *</label>
+                    <textarea id="porque_marketplace" name="porque_marketplace" rows="4" required placeholder="Descreva os motivos..."></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label>Quais categorias você vende? (Pode marcar mais de uma) *</label>
+                    <div class="checkbox-group">
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="categorias" value="eletronicos">
+                            <span>Eletrônicos</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="categorias" value="moda">
+                            <span>Moda</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="categorias" value="casa">
+                            <span>Casa e Decoração</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="categorias" value="autopecas">
+                            <span>Autopeças</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="categorias" value="beleza">
+                            <span>Beleza e Cuidados Pessoais</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="categorias" value="esportes">
+                            <span>Esportes e Fitness</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="categorias" value="livros">
+                            <span>Livros e Papelaria</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="categorias" value="alimentos">
+                            <span>Alimentos e Bebidas</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="categorias" value="outros">
+                            <span>Outros</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label>Trabalha com produtos de marca própria ou genéricos? *</label>
+                    <div class="radio-group">
+                        <label class="radio-label">
+                            <input type="radio" name="tipo_produto" value="marca_propria" required>
+                            <span>Marca Própria</span>
+                        </label>
+                        <label class="radio-label">
+                            <input type="radio" name="tipo_produto" value="genericos">
+                            <span>Genéricos</span>
+                        </label>
+                        <label class="radio-label">
+                            <input type="radio" name="tipo_produto" value="ambos">
+                            <span>Ambos</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label>Tem marca registrada no INPI? *</label>
+                    <div class="radio-group">
+                        <label class="radio-label">
+                            <input type="radio" name="marca_inpi" value="sim" required>
+                            <span>Sim</span>
+                        </label>
+                        <label class="radio-label">
+                            <input type="radio" name="marca_inpi" value="nao">
+                            <span>Não</span>
+                        </label>
+                        <label class="radio-label">
+                            <input type="radio" name="marca_inpi" value="em_processo">
+                            <span>Em processo</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="form-group conditional" id="porque_nao_marca">
+                    <label for="porque_nao_marca_text">Por que não possui marca própria?</label>
+                    <textarea id="porque_nao_marca_text" name="porque_nao_marca_text" rows="3" placeholder="Descreva os motivos..."></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label>Trabalha com fornecedor nacional ou internacional? *</label>
+                    <div class="radio-group">
+                        <label class="radio-label">
+                            <input type="radio" name="tipo_fornecedor" value="nacional" required>
+                            <span>Nacional</span>
+                        </label>
+                        <label class="radio-label">
+                            <input type="radio" name="tipo_fornecedor" value="internacional">
+                            <span>Internacional</span>
+                        </label>
+                        <label class="radio-label">
+                            <input type="radio" name="tipo_fornecedor" value="ambos">
+                            <span>Ambos</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="form-group conditional" id="estado_fornecedor_group">
+                    <label for="estado_fornecedor">Qual o estado do fornecedor nacional?</label>
+                    <select id="estado_fornecedor" name="estado_fornecedor">
+                        <option value="">Selecione...</option>
+                        <option value="AC">Acre</option>
+                        <option value="AL">Alagoas</option>
+                        <option value="AP">Amapá</option>
+                        <option value="AM">Amazonas</option>
+                        <option value="BA">Bahia</option>
+                        <option value="CE">Ceará</option>
+                        <option value="DF">Distrito Federal</option>
+                        <option value="ES">Espírito Santo</option>
+                        <option value="GO">Goiás</option>
+                        <option value="MA">Maranhão</option>
+                        <option value="MT">Mato Grosso</option>
+                        <option value="MS">Mato Grosso do Sul</option>
+                        <option value="MG">Minas Gerais</option>
+                        <option value="PA">Pará</option>
+                        <option value="PB">Paraíba</option>
+                        <option value="PR">Paraná</option>
+                        <option value="PE">Pernambuco</option>
+                        <option value="PI">Piauí</option>
+                        <option value="RJ">Rio de Janeiro</option>
+                        <option value="RN">Rio Grande do Norte</option>
+                        <option value="RS">Rio Grande do Sul</option>
+                        <option value="RO">Rondônia</option>
+                        <option value="RR">Roraima</option>
+                        <option value="SC">Santa Catarina</option>
+                        <option value="SP">São Paulo</option>
+                        <option value="SE">Sergipe</option>
+                        <option value="TO">Tocantins</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>Faz importação? *</label>
+                    <div class="radio-group">
+                        <label class="radio-label">
+                            <input type="radio" name="importacao" value="sim" required>
+                            <span>Sim</span>
+                        </label>
+                        <label class="radio-label">
+                            <input type="radio" name="importacao" value="nao">
+                            <span>Não</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="form-group conditional" id="tempo_importacao_group">
+                    <label for="tempo_importacao">Há quanto tempo faz importação?</label>
+                    <input type="text" id="tempo_importacao" name="tempo_importacao" placeholder="Ex: 2 anos">
+                </div>
+
+                <div class="form-group">
+                    <label>Compra à vista ou a prazo? *</label>
+                    <div class="radio-group">
+                        <label class="radio-label">
+                            <input type="radio" name="forma_compra" value="vista" required>
+                            <span>À vista</span>
+                        </label>
+                        <label class="radio-label">
+                            <input type="radio" name="forma_compra" value="prazo">
+                            <span>A prazo</span>
+                        </label>
+                        <label class="radio-label">
+                            <input type="radio" name="forma_compra" value="ambos">
+                            <span>Ambos</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="problemas_fornecedores">Quais os problemas que você enfrenta com fornecedores?</label>
+                    <textarea id="problemas_fornecedores" name="problemas_fornecedores" rows="4" placeholder="Descreva os principais problemas..."></textarea>
+                </div>
+            </section>
+
+            <!-- Seção 3: Operação e Estrutura -->
+            <section class="form-section" data-section="3">
+                <h2>🏢 Operação e Estrutura</h2>
+                
+                <div class="form-group">
+                    <label for="faturamento">Qual faturamento mensal? *</label>
+                    <select id="faturamento" name="faturamento" required>
+                        <option value="">Selecione...</option>
+                        <option value="ate_10k">Até R$ 10.000</option>
+                        <option value="10k_30k">R$ 10.000 - R$ 30.000</option>
+                        <option value="30k_50k">R$ 30.000 - R$ 50.000</option>
+                        <option value="50k_100k">R$ 50.000 - R$ 100.000</option>
+                        <option value="100k_300k">R$ 100.000 - R$ 300.000</option>
+                        <option value="300k_500k">R$ 300.000 - R$ 500.000</option>
+                        <option value="500k_1m">R$ 500.000 - R$ 1.000.000</option>
+                        <option value="acima_1m">Acima de R$ 1.000.000</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="funcionarios">Quantos funcionários? *</label>
+                    <select id="funcionarios" name="funcionarios" required>
+                        <option value="">Selecione...</option>
+                        <option value="0">Apenas eu (sem funcionários)</option>
+                        <option value="1_3">1 a 3 funcionários</option>
+                        <option value="4_10">4 a 10 funcionários</option>
+                        <option value="11_20">11 a 20 funcionários</option>
+                        <option value="21_50">21 a 50 funcionários</option>
+                        <option value="acima_50">Acima de 50 funcionários</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="problemas_funcionarios">Quais os problemas você enfrenta com funcionários?</label>
+                    <textarea id="problemas_funcionarios" name="problemas_funcionarios" rows="4" placeholder="Descreva os principais problemas..."></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label>Opera com logística terceirizada? *</label>
+                    <div class="radio-group">
+                        <label class="radio-label">
+                            <input type="radio" name="logistica_terceirizada" value="sim" required>
+                            <span>Sim</span>
+                        </label>
+                        <label class="radio-label">
+                            <input type="radio" name="logistica_terceirizada" value="nao">
+                            <span>Não</span>
+                        </label>
+                        <label class="radio-label">
+                            <input type="radio" name="logistica_terceirizada" value="parcial">
+                            <span>Parcialmente</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label>Possui galpão próprio ou alugado? *</label>
+                    <div class="radio-group">
+                        <label class="radio-label">
+                            <input type="radio" name="galpao" value="proprio" required>
+                            <span>Próprio</span>
+                        </label>
+                        <label class="radio-label">
+                            <input type="radio" name="galpao" value="alugado">
+                            <span>Alugado</span>
+                        </label>
+                        <label class="radio-label">
+                            <input type="radio" name="galpao" value="nao_possui">
+                            <span>Não possui</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label>Usa fulfillment de algum canal de venda? *</label>
+                    <div class="radio-group">
+                        <label class="radio-label">
+                            <input type="radio" name="fulfillment" value="sim" required>
+                            <span>Sim</span>
+                        </label>
+                        <label class="radio-label">
+                            <input type="radio" name="fulfillment" value="nao">
+                            <span>Não</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="tempo_embalagem">Quanto % do seu tempo gasta com embalagem e envio? *</label>
+                    <select id="tempo_embalagem" name="tempo_embalagem" required>
+                        <option value="">Selecione...</option>
+                        <option value="0_10">0% - 10%</option>
+                        <option value="11_25">11% - 25%</option>
+                        <option value="26_50">26% - 50%</option>
+                        <option value="51_75">51% - 75%</option>
+                        <option value="76_100">76% - 100%</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="tempo_mercado">Há quanto tempo está operando no mercado de marketplaces? *</label>
+                    <select id="tempo_mercado" name="tempo_mercado" required>
+                        <option value="">Selecione...</option>
+                        <option value="menos_6m">Menos de 6 meses</option>
+                        <option value="6m_1a">6 meses a 1 ano</option>
+                        <option value="1a_2a">1 a 2 anos</option>
+                        <option value="2a_5a">2 a 5 anos</option>
+                        <option value="acima_5a">Acima de 5 anos</option>
+                    </select>
+                </div>
+            </section>
+
+            <!-- Seção 4: Canais de Vendas -->
+            <section class="form-section" data-section="4">
+                <h2>🛒 Canais de Vendas</h2>
+                
+                <div class="form-group">
+                    <label>Quais os canais de vendas você vende hoje? (Pode marcar mais de um) *</label>
+                    <div class="checkbox-group">
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="canais" value="mercadolivre">
+                            <span>Mercado Livre</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="canais" value="amazon">
+                            <span>Amazon</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="canais" value="magalu">
+                            <span>Magalu</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="canais" value="shopee">
+                            <span>Shopee</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="canais" value="tiktokshop">
+                            <span>TikTok Shop</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="canais" value="shein">
+                            <span>Shein</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="canais" value="americanas">
+                            <span>Americanas</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="canais" value="casasbahia">
+                            <span>Casas Bahia</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="canais" value="outros">
+                            <span>Outros</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="dificuldades_canais">Quais as dificuldades você enfrenta hoje em vender nesses canais? *</label>
+                    <textarea id="dificuldades_canais" name="dificuldades_canais" rows="4" required placeholder="Descreva as principais dificuldades..."></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="melhorias_canais">O que deveria ter de melhoria nos canais de vendas onde atua?</label>
+                    <textarea id="melhorias_canais" name="melhorias_canais" rows="4" placeholder="Descreva suas sugestões..."></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="marketplace_lucro">Qual marketplace dá mais lucro? *</label>
+                    <select id="marketplace_lucro" name="marketplace_lucro" required>
+                        <option value="">Selecione...</option>
+                        <option value="mercadolivre">Mercado Livre</option>
+                        <option value="amazon">Amazon</option>
+                        <option value="magalu">Magalu</option>
+                        <option value="shopee">Shopee</option>
+                        <option value="tiktokshop">TikTok Shop</option>
+                        <option value="shein">Shein</option>
+                        <option value="outros">Outros</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="marketplace_trabalho">Qual dá mais trabalho operacional? *</label>
+                    <select id="marketplace_trabalho" name="marketplace_trabalho" required>
+                        <option value="">Selecione...</option>
+                        <option value="mercadolivre">Mercado Livre</option>
+                        <option value="amazon">Amazon</option>
+                        <option value="magalu">Magalu</option>
+                        <option value="shopee">Shopee</option>
+                        <option value="tiktokshop">TikTok Shop</option>
+                        <option value="shein">Shein</option>
+                        <option value="outros">Outros</option>
+                    </select>
+                </div>
+            </section>
+
+            <!-- Seção 5: Comércio Físico e Site Próprio -->
+            <section class="form-section" data-section="5">
+                <h2>🏪 Comércio Físico e Site Próprio</h2>
+                
+                <div class="form-group">
+                    <label>Vende no comércio físico? *</label>
+                    <div class="radio-group">
+                        <label class="radio-label">
+                            <input type="radio" name="comercio_fisico" value="sim" required>
+                            <span>Sim</span>
+                        </label>
+                        <label class="radio-label">
+                            <input type="radio" name="comercio_fisico" value="nao">
+                            <span>Não</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="form-group conditional" id="lucro_fisico_digital_group">
+                    <label>Qual dá mais lucro: físico ou digital?</label>
+                    <div class="radio-group">
+                        <label class="radio-label">
+                            <input type="radio" name="lucro_fisico_digital" value="fisico">
+                            <span>Físico</span>
+                        </label>
+                        <label class="radio-label">
+                            <input type="radio" name="lucro_fisico_digital" value="digital">
+                            <span>Digital</span>
+                        </label>
+                        <label class="radio-label">
+                            <input type="radio" name="lucro_fisico_digital" value="similar">
+                            <span>Similar</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label>Vende em site próprio? *</label>
+                    <div class="radio-group">
+                        <label class="radio-label">
+                            <input type="radio" name="site_proprio" value="sim" required>
+                            <span>Sim</span>
+                        </label>
+                        <label class="radio-label">
+                            <input type="radio" name="site_proprio" value="nao">
+                            <span>Não</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="form-group conditional" id="dificuldades_site_group">
+                    <label for="dificuldades_site">Quais as dificuldades em vender em um site próprio?</label>
+                    <textarea id="dificuldades_site" name="dificuldades_site" rows="4" placeholder="Descreva as dificuldades..."></textarea>
+                </div>
+
+                <div class="form-group conditional" id="plataforma_site_group">
+                    <label for="plataforma_site">Qual plataforma utiliza?</label>
+                    <select id="plataforma_site" name="plataforma_site">
+                        <option value="">Selecione...</option>
+                        <option value="nuvemshop">Nuvemshop</option>
+                        <option value="loja_integrada">Loja Integrada</option>
+                        <option value="shopify">Shopify</option>
+                        <option value="tray">Tray</option>
+                        <option value="vtex">VTEX</option>
+                        <option value="magento">Magento</option>
+                        <option value="woocommerce">WooCommerce</option>
+                        <option value="wordpress">WordPress</option>
+                        <option value="outros">Outros</option>
+                    </select>
+                </div>
+
+                <div class="form-group conditional" id="melhoria_plataforma_group">
+                    <label for="melhoria_plataforma">O que deveria ter de melhoria na plataforma que utiliza?</label>
+                    <textarea id="melhoria_plataforma" name="melhoria_plataforma" rows="4" placeholder="Descreva suas sugestões..."></textarea>
+                </div>
+
+                <div class="form-group conditional" id="gateway_pagamento_group">
+                    <label>Qual Gateway de pagamento utiliza? (Pode marcar mais de um)</label>
+                    <div class="checkbox-group">
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="gateway" value="mercadopago">
+                            <span>Mercado Pago</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="gateway" value="pagseguro">
+                            <span>PagSeguro</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="gateway" value="pagarme">
+                            <span>Pagar.me</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="gateway" value="appmax">
+                            <span>Appmax</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="gateway" value="cartpanda">
+                            <span>CartPanda</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="gateway" value="outros">
+                            <span>Outros</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="form-group conditional" id="logistica_site_group">
+                    <label for="logistica_site">Qual logística do site utiliza?</label>
+                    <input type="text" id="logistica_site" name="logistica_site" placeholder="Ex: Correios, transportadora própria...">
+                </div>
+            </section>
+
+            <!-- Seção 6: ERPs e Sistemas de Integração -->
+            <section class="form-section" data-section="6">
+                <h2>💻 ERPs e Sistemas de Integração</h2>
+                
+                <div class="form-group">
+                    <label>Usa ERP de integração? *</label>
+                    <div class="radio-group">
+                        <label class="radio-label">
+                            <input type="radio" name="usa_erp" value="sim" required>
+                            <span>Sim</span>
+                        </label>
+                        <label class="radio-label">
+                            <input type="radio" name="usa_erp" value="nao">
+                            <span>Não</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="form-group conditional" id="qual_erp_group">
+                    <label>Qual ERP? (Pode marcar mais de um)</label>
+                    <div class="checkbox-group">
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="erp" value="bling">
+                            <span>Bling</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="erp" value="tiny">
+                            <span>Tiny</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="erp" value="omie">
+                            <span>Omie</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="erp" value="vhsys">
+                            <span>VHsys</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="erp" value="softvar">
+                            <span>Softvar</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="erp" value="ifc8">
+                            <span>IFC8 ERP</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="erp" value="person">
+                            <span>Person Cloud</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="erp" value="effective">
+                            <span>Effective</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="erp" value="soften">
+                            <span>Soften Sistemas</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="erp" value="outros">
+                            <span>Outros</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="form-group conditional" id="porque_erp_group">
+                    <label>Por que utiliza um ERP? (Pode marcar mais de um)</label>
+                    <div class="checkbox-group">
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="motivo_erp" value="estoque">
+                            <span>Controle de estoque</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="motivo_erp" value="financeiro">
+                            <span>Gestão financeira</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="motivo_erp" value="notas">
+                            <span>Emissão de notas fiscais</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="motivo_erp" value="canais">
+                            <span>Fácil gestão de canais</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="motivo_erp" value="integracao">
+                            <span>Integração entre sistemas</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="motivo_erp" value="relatorios">
+                            <span>Relatórios e análises</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="melhoria_erp">No seu ponto de vista, o que deveria ter de melhoria em um ERP?</label>
+                    <textarea id="melhoria_erp" name="melhoria_erp" rows="4" placeholder="Descreva suas sugestões..."></textarea>
+                </div>
+            </section>
+
+            <!-- Seção 7: Hubs de Integração -->
+            <section class="form-section" data-section="7">
+                <h2>🔗 Hubs de Integração</h2>
+                
+                <div class="form-group">
+                    <label>Usa hub de integração? *</label>
+                    <div class="radio-group">
+                        <label class="radio-label">
+                            <input type="radio" name="usa_hub" value="sim" required>
+                            <span>Sim</span>
+                        </label>
+                        <label class="radio-label">
+                            <input type="radio" name="usa_hub" value="nao">
+                            <span>Não</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="form-group conditional" id="quais_hubs_group">
+                    <label>Quais hubs usa? (Pode marcar mais de um)</label>
+                    <div class="checkbox-group">
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="hubs" value="upseller">
+                            <span>UpSeller</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="hubs" value="anymarket">
+                            <span>ANYMARKET</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="hubs" value="pluggto">
+                            <span>Plugg.to</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="hubs" value="hub2b">
+                            <span>Hub2b</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="hubs" value="olist">
+                            <span>Olist (Hub de Integração)</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="hubs" value="ideris">
+                            <span>Ideris</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="hubs" value="hubsell">
+                            <span>Hubsell</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="hubs" value="magis5">
+                            <span>Magis5 Hub</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="hubs" value="linx">
+                            <span>Linx Commerce</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="hubs" value="hubnoov">
+                            <span>HubNoov</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="hubs" value="outros">
+                            <span>Outros</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="form-group conditional" id="porque_hub_group">
+                    <label for="porque_hub">Por que usa o Hub de integração?</label>
+                    <textarea id="porque_hub" name="porque_hub" rows="4" placeholder="Descreva os motivos..."></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="melhoria_hub">O que deveria ter de melhoria em um hub de integração?</label>
+                    <textarea id="melhoria_hub" name="melhoria_hub" rows="4" placeholder="Descreva suas sugestões..."></textarea>
+                </div>
+            </section>
+
+            <!-- Seção 8: Ferramentas de Análise de Mercado -->
+            <section class="form-section" data-section="8">
+                <h2>📊 Ferramentas de Análise de Mercado</h2>
+                
+                <div class="form-group">
+                    <label>Quais dessas ferramentas de análise de mercado você utiliza? (Pode marcar mais de uma)</label>
+                    <div class="checkbox-group">
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="ferramentas_analise" value="mercadoturbo">
+                            <span>Mercado Turbo</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="ferramentas_analise" value="avantpro">
+                            <span>Avantpro</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="ferramentas_analise" value="metrify">
+                            <span>Metrify</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="ferramentas_analise" value="sellesta">
+                            <span>Sellesta</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="ferramentas_analise" value="anytools">
+                            <span>Anytools</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="ferramentas_analise" value="sellerproanalytics">
+                            <span>Seller Pro Analytics</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="ferramentas_analise" value="upseller">
+                            <span>UpSeller</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="ferramentas_analise" value="nenhuma">
+                            <span>Não utilizo nenhuma</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="ferramentas_analise" value="outros">
+                            <span>Outros</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="melhoria_ferramenta_analise">O que deveria ter de melhoria na ferramenta de pesquisa de mercado?</label>
+                    <textarea id="melhoria_ferramenta_analise" name="melhoria_ferramenta_analise" rows="4" placeholder="Descreva suas sugestões..."></textarea>
+                </div>
+            </section>
+
+            <!-- Seção 9: Relacionamento com Clientes -->
+            <section class="form-section" data-section="9">
+                <h2>👥 Relacionamento com Clientes</h2>
+                
+                <div class="form-group">
+                    <label>Você consegue fazer remarketing para quem já comprou? *</label>
+                    <div class="radio-group">
+                        <label class="radio-label">
+                            <input type="radio" name="remarketing" value="sim" required>
+                            <span>Sim</span>
+                        </label>
+                        <label class="radio-label">
+                            <input type="radio" name="remarketing" value="nao">
+                            <span>Não</span>
+                        </label>
+                        <label class="radio-label">
+                            <input type="radio" name="remarketing" value="parcial">
+                            <span>Parcialmente</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label>Tem acesso aos dados dos clientes (CPF, email, telefone)? *</label>
+                    <div class="radio-group">
+                        <label class="radio-label">
+                            <input type="radio" name="acesso_dados" value="sim" required>
+                            <span>Sim</span>
+                        </label>
+                        <label class="radio-label">
+                            <input type="radio" name="acesso_dados" value="nao">
+                            <span>Não</span>
+                        </label>
+                        <label class="radio-label">
+                            <input type="radio" name="acesso_dados" value="parcial">
+                            <span>Parcialmente</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="recompra">Quantos % dos seus clientes compram novamente? *</label>
+                    <select id="recompra" name="recompra" required>
+                        <option value="">Selecione...</option>
+                        <option value="0_5">0% - 5%</option>
+                        <option value="6_10">6% - 10%</option>
+                        <option value="11_20">11% - 20%</option>
+                        <option value="21_30">21% - 30%</option>
+                        <option value="acima_30">Acima de 30%</option>
+                        <option value="nao_sei">Não sei</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>Usa alguma automação no atendimento? *</label>
+                    <div class="radio-group">
+                        <label class="radio-label">
+                            <input type="radio" name="automacao_atendimento" value="sim" required>
+                            <span>Sim</span>
+                        </label>
+                        <label class="radio-label">
+                            <input type="radio" name="automacao_atendimento" value="nao">
+                            <span>Não</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label>Usa IA para criar fotos/vídeos de produtos? *</label>
+                    <div class="radio-group">
+                        <label class="radio-label">
+                            <input type="radio" name="ia_produtos" value="sim" required>
+                            <span>Sim</span>
+                        </label>
+                        <label class="radio-label">
+                            <input type="radio" name="ia_produtos" value="nao">
+                            <span>Não</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label>Responde clientes após 22h? *</label>
+                    <div class="radio-group">
+                        <label class="radio-label">
+                            <input type="radio" name="responde_22h" value="manual" required>
+                            <span>Sim, manualmente</span>
+                        </label>
+                        <label class="radio-label">
+                            <input type="radio" name="responde_22h" value="automatico">
+                            <span>Sim, automaticamente</span>
+                        </label>
+                        <label class="radio-label">
+                            <input type="radio" name="responde_22h" value="nao">
+                            <span>Não respondo</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="carrinhos_abandonados">Quantos % dos carrinhos são abandonados? *</label>
+                    <select id="carrinhos_abandonados" name="carrinhos_abandonados" required>
+                        <option value="">Selecione...</option>
+                        <option value="0_20">0% - 20%</option>
+                        <option value="21_40">21% - 40%</option>
+                        <option value="41_60">41% - 60%</option>
+                        <option value="61_80">61% - 80%</option>
+                        <option value="acima_80">Acima de 80%</option>
+                        <option value="nao_sei">Não sei</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="recuperar_carrinhos">Faz alguma ação para recuperar? Como?</label>
+                    <textarea id="recuperar_carrinhos" name="recuperar_carrinhos" rows="3" placeholder="Descreva as ações..."></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label>Faz contato pós-venda? *</label>
+                    <div class="radio-group">
+                        <label class="radio-label">
+                            <input type="radio" name="pos_venda" value="sim" required>
+                            <span>Sim</span>
+                        </label>
+                        <label class="radio-label">
+                            <input type="radio" name="pos_venda" value="nao">
+                            <span>Não</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label>Tem programa de fidelidade? *</label>
+                    <div class="radio-group">
+                        <label class="radio-label">
+                            <input type="radio" name="fidelidade" value="sim" required>
+                            <span>Sim</span>
+                        </label>
+                        <label class="radio-label">
+                            <input type="radio" name="fidelidade" value="nao">
+                            <span>Não</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label>Envia ofertas para clientes antigos? *</label>
+                    <div class="radio-group">
+                        <label class="radio-label">
+                            <input type="radio" name="ofertas_antigos" value="sim" required>
+                            <span>Sim</span>
+                        </label>
+                        <label class="radio-label">
+                            <input type="radio" name="ofertas_antigos" value="nao">
+                            <span>Não</span>
+                        </label>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Seção 10: Marketing e Redes Sociais -->
+            <section class="form-section" data-section="10">
+                <h2>📱 Marketing e Redes Sociais</h2>
+                
+                <div class="form-group">
+                    <label>Usa as redes sociais para vender? *</label>
+                    <div class="radio-group">
+                        <label class="radio-label">
+                            <input type="radio" name="usa_redes" value="sim" required>
+                            <span>Sim</span>
+                        </label>
+                        <label class="radio-label">
+                            <input type="radio" name="usa_redes" value="nao">
+                            <span>Não</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="form-group conditional" id="quais_redes_group">
+                    <label>Quais delas? (Pode marcar mais de uma)</label>
+                    <div class="checkbox-group">
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="redes_sociais" value="tiktok">
+                            <span>TikTok</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="redes_sociais" value="instagram">
+                            <span>Instagram</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="redes_sociais" value="facebook">
+                            <span>Facebook</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="redes_sociais" value="youtube">
+                            <span>YouTube</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="redes_sociais" value="kwai">
+                            <span>Kwai</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="redes_sociais" value="outros">
+                            <span>Outros</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="form-group conditional" id="cria_conteudo_group">
+                    <label>Cria conteúdos direcionado a vendas?</label>
+                    <div class="radio-group">
+                        <label class="radio-label">
+                            <input type="radio" name="cria_conteudo" value="sim">
+                            <span>Sim</span>
+                        </label>
+                        <label class="radio-label">
+                            <input type="radio" name="cria_conteudo" value="nao">
+                            <span>Não</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="form-group conditional" id="faz_live_group">
+                    <label>Faz live?</label>
+                    <div class="radio-group">
+                        <label class="radio-label">
+                            <input type="radio" name="faz_live" value="sim">
+                            <span>Sim</span>
+                        </label>
+                        <label class="radio-label">
+                            <input type="radio" name="faz_live" value="nao">
+                            <span>Não</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="dificuldade_redes">Qual a sua dificuldade em usar as redes e criação de conteúdo para vender mais?</label>
+                    <textarea id="dificuldade_redes" name="dificuldade_redes" rows="4" placeholder="Descreva suas dificuldades..."></textarea>
+                </div>
+            </section>
+
+            <!-- Seção 11: Investimentos e Soluções -->
+            <section class="form-section" data-section="11">
+                <h2>💰 Investimentos e Soluções</h2>
+                
+                <div class="form-group">
+                    <label for="gasto_ferramentas">Quanto gasta mensalmente com ferramentas, IA, software? *</label>
+                    <select id="gasto_ferramentas" name="gasto_ferramentas" required>
+                        <option value="">Selecione...</option>
+                        <option value="0_500">R$ 0 - R$ 500</option>
+                        <option value="501_1000">R$ 501 - R$ 1.000</option>
+                        <option value="1001_2000">R$ 1.001 - R$ 2.000</option>
+                        <option value="2001_5000">R$ 2.001 - R$ 5.000</option>
+                        <option value="acima_5000">Acima de R$ 5.000</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>Quanto investiria em uma solução que resolvesse TODAS essas dores? *</label>
+                    <div class="radio-group">
+                        <label class="radio-label">
+                            <input type="radio" name="investimento_solucao" value="ate_10k" required>
+                            <span>Até R$ 10.000</span>
+                        </label>
+                        <label class="radio-label">
+                            <input type="radio" name="investimento_solucao" value="10k_30k">
+                            <span>R$ 10.000 - R$ 30.000</span>
+                        </label>
+                        <label class="radio-label">
+                            <input type="radio" name="investimento_solucao" value="30k_50k">
+                            <span>R$ 30.000 - R$ 50.000</span>
+                        </label>
+                        <label class="radio-label">
+                            <input type="radio" name="investimento_solucao" value="50k_100k">
+                            <span>R$ 50.000 - R$ 100.000</span>
+                        </label>
+                        <label class="radio-label">
+                            <input type="radio" name="investimento_solucao" value="acima_100k">
+                            <span>Acima de R$ 100.000</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label>Marque o que seria ESSENCIAL para você: (Pode marcar mais de um) *</label>
+                    <div class="checkbox-group">
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="essencial" value="recuperacao_vendas">
+                            <span>Recuperação automática de vendas perdidas</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="essencial" value="site_integrado">
+                            <span>Site próprio integrado aos marketplaces</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="essencial" value="dados_clientes">
+                            <span>Acesso total aos dados dos clientes</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="essencial" value="ia_atendimento">
+                            <span>IA para atendimento 24/7</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="essencial" value="criacao_criativos">
+                            <span>Criação automática de criativos</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="essencial" value="gestao_fiscal">
+                            <span>Gestão fiscal/controladoria incluída</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="essencial" value="fulfillment">
+                            <span>Parceria com fulfillment</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="essencial" value="importacao">
+                            <span>Importação com marca própria</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="essencial" value="dashboard">
+                            <span>Dashboard unificado de todos canais</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="essencial" value="crm">
+                            <span>CRM com remarketing automático</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label>Modelo de Pagamento Preferido: *</label>
+                    <div class="radio-group">
+                        <label class="radio-label">
+                            <input type="radio" name="modelo_pagamento" value="setup_mensalidade" required>
+                            <span>Implementação única + mensalidade baixa</span>
+                        </label>
+                        <label class="radio-label">
+                            <input type="radio" name="modelo_pagamento" value="so_mensalidade">
+                            <span>Só mensalidade sem setup</span>
+                        </label>
+                        <label class="radio-label">
+                            <input type="radio" name="modelo_pagamento" value="performance">
+                            <span>Pagamento por performance (% das vendas)</span>
+                        </label>
+                        <label class="radio-label">
+                            <input type="radio" name="modelo_pagamento" value="hibrido">
+                            <span>Modelo híbrido</span>
+                        </label>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Seção 12: Urgência e Decisão -->
+            <section class="form-section" data-section="12">
+                <h2>⏰ Urgência e Decisão</h2>
+                
+                <div class="form-group">
+                    <label>Em quanto tempo precisa resolver essas dores? *</label>
+                    <div class="radio-group">
+                        <label class="radio-label">
+                            <input type="radio" name="urgencia" value="imediato" required>
+                            <span>Imediato (próximos 30 dias)</span>
+                        </label>
+                        <label class="radio-label">
+                            <input type="radio" name="urgencia" value="curto">
+                            <span>Curto prazo (3-6 meses)</span>
+                        </label>
+                        <label class="radio-label">
+                            <input type="radio" name="urgencia" value="medio">
+                            <span>Médio prazo (6-12 meses)</span>
+                        </label>
+                        <label class="radio-label">
+                            <input type="radio" name="urgencia" value="sem_pressa">
+                            <span>Sem pressa</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label>Quem decide sobre novos investimentos em tecnologia? *</label>
+                    <div class="radio-group">
+                        <label class="radio-label">
+                            <input type="radio" name="decisor" value="eu" required>
+                            <span>Eu decido sozinho</span>
+                        </label>
+                        <label class="radio-label">
+                            <input type="radio" name="decisor" value="socios">
+                            <span>Eu + sócios</span>
+                        </label>
+                        <label class="radio-label">
+                            <input type="radio" name="decisor" value="superior">
+                            <span>Preciso aprovação superior</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label>Próximos Passos: (Pode marcar mais de um)</label>
+                    <div class="checkbox-group">
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="proximos_passos" value="analise">
+                            <span>Gostaria de receber uma análise gratuita da minha operação</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="proximos_passos" value="testar">
+                            <span>Tenho interesse em ser um dos primeiros a testar a solução</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="proximos_passos" value="webinar">
+                            <span>Quero participar de um webinar sobre o tema</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="proximos_passos" value="aguardar">
+                            <span>Prefiro aguardar mais informações</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label>Conhece outros sellers que sofrem com os mesmos problemas? *</label>
+                    <div class="radio-group">
+                        <label class="radio-label">
+                            <input type="radio" name="conhece_outros" value="sim" required>
+                            <span>Sim</span>
+                        </label>
+                        <label class="radio-label">
+                            <input type="radio" name="conhece_outros" value="nao">
+                            <span>Não</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="form-group conditional" id="indicacao_contatos_group">
+                    <label for="indicacao_contatos">Poderia indicar 3 contatos?</label>
+                    <textarea id="indicacao_contatos" name="indicacao_contatos" rows="4" placeholder="Nome, telefone/email..."></textarea>
+                </div>
+            </section>
+
+            <!-- Seção 13: Perguntas Abertas Estratégicas -->
+            <section class="form-section" data-section="13">
+                <h2>💡 Perguntas Estratégicas</h2>
+                
+                <div class="form-group">
+                    <label for="resolver_uma_coisa">Se você pudesse resolver UMA ÚNICA coisa na sua operação com um estalar de dedos, o que seria? *</label>
+                    <textarea id="resolver_uma_coisa" name="resolver_uma_coisa" rows="4" required placeholder="Descreva..."></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="perda_mensal">Quanto você estima que perde por mês por não ter as ferramentas adequadas?</label>
+                    <input type="text" id="perda_mensal" name="perda_mensal" placeholder="Ex: R$ 5.000">
+                </div>
+
+                <div class="form-group">
+                    <label for="impede_crescer">O que te impede hoje de crescer 2x no próximo ano? *</label>
+                    <textarea id="impede_crescer" name="impede_crescer" rows="4" required placeholder="Descreva os principais obstáculos..."></textarea>
+                </div>
+            </section>
+
+            <!-- Navegação -->
+            <div class="form-navigation">
+                <button type="button" class="btn btn-secondary" id="prevBtn" style="display: none;">
+                    ← Anterior
+                </button>
+                <button type="button" class="btn btn-primary" id="nextBtn">
+                    Próximo →
+                </button>
+                <button type="submit" class="btn btn-success" id="submitBtn" style="display: none;">
+                    Enviar Pesquisa
+                </button>
+            </div>
+        </form>
+
+        <!-- Modal de Sucesso -->
+        <div id="successModal" class="modal">
+            <div class="modal-content">
+                <h2>✅ Pesquisa Enviada com Sucesso!</h2>
+                <p>Muito obrigado por participar da nossa pesquisa de mercado.</p>
+                <p>Suas respostas são muito importantes para entendermos melhor as necessidades dos sellers.</p>
+                <button class="btn btn-primary" onclick="location.reload()">Fechar</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
